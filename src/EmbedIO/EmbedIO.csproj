@@ -26,9 +26,6 @@
 
   <ItemGroup>
     <None Include="..\..\LICENSE" Link="LICENSE" Pack="true" PackagePath="" />
-  </ItemGroup>
-
-  <ItemGroup>
     <PackageReference Include="Unosquare.Swan.Lite" />
   </ItemGroup>
   
